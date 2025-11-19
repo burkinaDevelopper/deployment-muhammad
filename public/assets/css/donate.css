@@ -1,0 +1,447 @@
+
+.f-ctr {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type=number] {
+    -moz-appearance: textfield;
+  }
+.section-2 {
+    display: none;
+    color:#242528;
+    font-family: 'Nunito', sans-serif;
+    margin: 10px 0;
+}
+.section-2 .container-1 {
+    width: 100%;
+    height: auto;
+    padding: 10px 0;
+} 
+.section-2 .container-1 .btn-donate{
+    width: 99%;
+    max-width: 400px;
+}
+.section-2 .container-1 .btn-donate .btn {
+    width: 100%;
+    height: 45px;
+    border-radius: 30px;
+    border : none;
+    background: rgb(255, 161, 173);
+    cursor: pointer;
+    font-family: "Nunito", sans-serif;
+}
+.section-2 .container-1 .btn-donate .btn span {
+    color: #fff;
+    font-size: 20px;
+    font-weight: 700;
+    text-align: center;
+    white-space: nowrap;
+    user-select: none;
+}
+.section-2 .container-2 {
+    position: fixed;
+    z-index: 1000;
+    inset: 0;
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.25);
+}
+.section-2 .container-2 form {
+    position: absolute;
+    inset: 0;
+    padding: 4px 3px;
+}
+.section-2 .container-2 form .page {
+    position: absolute;
+    left: 50%;
+    width: 100%;
+    max-width: 400px;
+    min-width: 150px;
+    height: auto;
+    max-height: 90vh;
+    transform: translate(-50%);
+    background-color: #fff;
+    border-radius: 6px;
+    overflow-y: scroll;
+    overflow-x: hidden;
+}
+.section-2 .container-2 form .page-1{
+    display: none;
+    padding: 10px 20px 30px;
+}
+.section-2 .container-2 form .page{
+    padding: 20px 20px 30px;
+}
+.section-2 .container-2 form .page .rows {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+/* page 1 */
+.section-2 .container-2 form .page-1 .rows .row{
+    width: 100%;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.section-2 .container-2 form .page .rows .row textarea::placeholder,
+.section-2 .container-2 form .page .rows .row input::placeholder {
+    color:#6c757d;
+    opacity: 0.5;
+    font-size: 16px;
+    font-weight: 600;
+}
+.section-2 .container-2 form .page-1 .rows .row2 input::placeholder {
+    font-size: 20px;
+}
+.section-2 .container-2 form .page-1 .rows .row1{
+    justify-content: space-between;
+    border: none !important;  
+}
+.section-2 .container-2 form .page-1 .rows .row1 h3 {
+    font-weight: bold;
+    font-size: 20px;
+}
+.section-2 .container-2 form .page-1 .rows .row1 .fa-xmark {
+    font-size: 16px;
+}
+.section-2 .container-2 form .page-1 .rows .row2:hover,
+.section-2 .container-2 form .page-1 .rows .row3:hover,
+.section-2 .container-2 form .page-1 .rows .row4 .form-control:hover {
+    border: 2px solid rgb(0, 0, 0,0.9);
+}
+.section-2 .container-2 form .page-1 .rows .row2 .dollar {
+    width: 40px;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    color: rgba(51, 51, 51, 0.7); 
+}
+.section-2 .container-2 form .page-1 .rows .row4 .form-control,
+.section-2 .container-2 form .page-1 .rows .row2,
+.section-2 .container-2 form .page-1 .rows .row3 {
+    border: 2px solid rgb(0, 0, 0,0.2);
+    border-radius: 8px;
+}
+.section-2 .container-2 form .page-1 .rows .row2 input,
+.section-2 .container-2 form .page-1 .rows .row3 input {
+    width: calc(100% - 40px);
+    height: 100%;
+    outline: none;
+    border: none;
+    padding: 0px 5px;
+    font-family: "Nunito", sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    border-radius: 5px;
+    background-color: transparent;
+}
+.section-2 .container-2 form .page-1 .rows .row2:focus-within,
+.section-2 .container-2 form .page-1 .rows .row3:focus-within,
+.section-2 .container-2 form .page-1 .rows .row4 .form-control:focus-within{
+    border: 2px solid rgb(53, 53, 53,0.9);
+}
+.section-2 .container-2 form .page-1 .rows .row3 input {
+    width: 100%;
+    font-weight: 600;
+    font-size: 18px;
+    padding: 0px 20px;
+}
+.section-2 .container-2 form .page-1 .rows .row4 {
+    flex-direction: column;
+    gap: 8px;
+    height: auto;
+    padding: 2px;
+}
+.section-2 .container-2 form .page-1 .rows .row4 textarea{
+    width: 100%;
+    height: 90px;
+    min-height: 30px;
+    outline: none;
+    border: none;
+    padding: 10px 18px;
+    font-family: "Nunito", sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    border-radius: 5px;
+    background-color: transparent;
+    resize: vertical;
+    display: block;
+    direction: auto;
+}
+.section-2 .container-2 form .page-1 .rows .row4 .hide-message {
+    display: none;
+    margin-left: 15px;
+    width: 100%;
+    align-items: center;
+    gap: 8px;
+    font-family: 'Nunito', sans-serif;
+    font-weight: 600;
+}
+.section-2 .container-2 form .page-1 .rows .row4 .hide-message.active {
+    display: flex;
+}
+.section-2 .container-2 form .page-1 .rows .row4 .hide-message input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+  }
+.section-2 .container-2 form .page-1 .rows .row4 .hide-message .show {
+    position: relative;
+    opacity: 0.8;
+    width: 20px;
+    height: 20px;
+    color:#6c757d;
+    opacity: 0.8;
+}
+.section-2 .container-2 form .page-1 .rows .row4 .hide-message .show:hover {
+    opacity: 1;
+}
+.section-2 .container-2 form .page-1 .rows .row4 .hide-message .show:hover:before {
+    content: "Only the creator will see your message.";
+    position: absolute;
+    top: -50px;
+    left: -150px;
+    width: 300px;
+    background: #0075ff;
+    color: white;
+    padding: 10px 10px;
+    font-family: "Nunito", sans-serif;
+    font-size: 16px;
+    border-radius: 10px;
+}
+.section-2 .container-2 form .page-1 .rows .row5 .btn {
+    width: 100%;
+    height: 45px;
+    border-radius: 30px;
+    border : none;
+    background: rgb(255, 161, 173);
+    font-family: "Nunito", sans-serif;
+    cursor: pointer;
+}
+.section-2 .container-2 form .page-1 .rows .row5 .btn span {
+    color: #fff;
+    font-size: 20px;
+    font-weight: 700;
+    text-align: center;
+    white-space: nowrap;
+    user-select: none;
+}
+/* page 2 */
+.section-2 .container-2 form .page-2 .rows .row{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    letter-spacing: 0.5px;
+}
+.section-2 .container-2 form .page-2 .rows .row1 {
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+.section-2 .container-2 form .page-2 .rows .row1 h3 {
+    font-weight: 700;
+    font-size: 19px;
+}
+.section-2 .container-2 form .page-2 .rows .row2 {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;  
+}
+.section-2 .container-2 form .page-2 .rows .row2 input:hover,
+.section-2 .container-2 form .page-2 .rows .row4 input:hover,
+.section-2 .container-2 form .page-2 .rows .row5:hover {
+    border: 2px solid rgb(53, 53, 53,0.9);
+}
+.section-2 .container-2 form .page-2 .rows .row2 input {
+    width: 100%;
+    height: 45px;
+    outline: none;
+    border: none;
+    padding: 10px 15px;
+    font-family: "Nunito", sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    background-color: transparent;
+    border: 2px solid rgb(0, 0, 0,0.2);
+    border-radius: 8px;
+    color:rgb(53, 53, 53,0.8);
+    line-height: 40px;
+}
+.section-2 .container-2 form .page-2 .rows .row2 input:focus { 
+    border: 2px solid rgb(53, 53, 53,0.9);
+}
+.section-2 .container-2 form .page-2 .rows .row2 input::placeholder {
+    color:#6c757d;
+    opacity: 0.5;
+    font-weight: 600;
+}
+.section-2 .container-2 form .page-2 .rows .row2 span {
+    padding: 5px 20px;
+    width: 100%;
+    text-align: left;
+    font-size: 15px;
+    font-weight: 700;
+    color: rgb(255, 0, 0,0.6);
+    display: none;
+}
+.section-2 .container-2 form .page-2 .rows .row9 .btn,
+.section-2 .container-2 form .page-2 .rows .row7 .btn,
+.section-2 .container-2 form .page-2 .rows .row3 .btn {
+    width: 100%;
+    height: 45px;
+    border-radius: 8px;
+    border : none;
+    background: rgb(255, 161, 173);
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    font-weight: 700;
+    color: #fff;
+}
+.section-2 .container-2 form .page-2 .rows .row4 {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.section-2 .container-2 form .page-2 .rows .row4 input {
+    width: 100%;
+    height: 45px;
+    outline: none;
+    border: none;
+    padding: 10px 15px;
+    font-family: "Nunito", sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    background-color: transparent;
+    border: 2px solid rgb(0, 0, 0,0.2);
+    border-radius: 8px;
+    color:rgb(53, 53, 53,0.8);
+    line-height: 40px;
+}
+.section-2 .container-2 form .page-2 .rows .row5 {
+    display: flex;
+    flex-direction: column;
+    border: 2px solid rgb(0, 0, 0,0.2);
+    border-radius: 8px;
+    padding: 5px 0;
+    gap: 5px;
+}
+.section-2 .container-2 form .page-2 .rows .row4 input:focus-within,
+.section-2 .container-2 form .page-2 .rows .row5:focus-within{
+    border: 2px solid rgb(53, 53, 53,0.9);
+}
+.section-2 .container-2 form .page-2 .rows .row5 .form-group {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.section-2 .container-2 form .page-2 .rows .row5 .form-group span  {
+    width: 40px;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    color: rgba(51, 51, 51, 0.7);
+}
+.section-2 .container-2 form .page-2 .rows .row5 .form-group input {
+    width: calc(100% - 40px);
+    height: 30px;
+    outline: none;
+    border: none;
+    background-color: transparent;
+    padding: 10px;
+    font-family: "Nunito", sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+}
+.section-2 .container-2 form .page-2 .rows .row5 .date .mmcvc {
+    width: calc(100% - 40px);
+    display: flex;
+    align-items: center;
+}
+.section-2 .container-2 form .page-2 .rows .row5 .date input::placeholder {
+    font-size: 12px;
+    font-weight: 700;
+}
+.section-2 .container-2 form .page-2 .rows .row5 .mmcvc span {
+    width: 2px;
+    color: rgba(51, 51, 51, 0.9);
+}
+.section-2 .container-2 form .page-2 .rows .row5 .date .mmcvc input {
+    width: 30px;
+    padding: 5px;
+    font-size: 14px;
+}
+.section-2 .container-2 form .page-2 .rows .row5 .date .mmcvc .cvc {
+    width: 50px;
+}
+.section-2 .container-2 form .page-2 .rows .row5 .date .mmcvc .cvc {
+    margin-left: 10px;
+}
+.section-2 .container-2 form .page-2 .rows .row6 {
+    display: none;
+}
+.section-2 .container-2 form .page-2 .rows .row6 span {
+    padding: 0 20px;
+    width: 100%;
+    text-align: left;
+    font-size: 14px;
+    font-weight: 400;
+    color: rgb(255, 0, 0,0.9);
+}
+.section-2 .container-2 form .page-2 .rows .row8 h3 {
+    width: 100%;
+    text-align: center;
+    font-size: 20px;
+    font-weight: 700;
+}
+.section-2 .container-2 form .page-2 .rows .row9 .btn {
+    background: #eee;
+}
+.section-2 .container-2 form .page-2 .rows .row9 .btn img {
+    width: 60px;
+}
+.section-2 .container-2 form .page-2 .rows .row10 span {
+    padding:20px 0 0;
+    width: 100%;
+    text-align: left;
+    font-size: 14px;
+    font-weight: 400;
+}
+/* page 3 */
+.section-2 .container-2 form .page-3{
+    position: relative;
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    display: none;
+}
+.section-2 .container-2 form .page-3 .spin{
+    position: absolute;
+    top: 25%;
+    width: 50px;
+    height: 50px;
+    border-radius: 100%;
+    border: 6px solid rgb(255, 161, 173);
+    transform: rotate(45deg);
+    border-top-color: rgb(255, 255, 255);
+    background-color: transparent;
+    font-size: 20px;
+    color: rgb(255, 161, 173);
+    animation-duration: 0.8s;
+}

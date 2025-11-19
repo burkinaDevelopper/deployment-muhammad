@@ -1,0 +1,3 @@
+color salat
+font salat
+responsive salat
